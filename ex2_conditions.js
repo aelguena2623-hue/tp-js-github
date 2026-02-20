@@ -5,12 +5,7 @@ function fizzBuzz(n) {
         } else if (i % 3 === 0) {
             console.log("Fizz");
         } else if (i % 5 === 0) {
-            console.log("Buzz");
-        } else {
-            console.log(i);
-        }
-    }
-}
-
-// Test
+            console.log("Buzz");}
+             else {
+            console.log(i); } }}
 fizzBuzz(20);
